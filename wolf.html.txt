@@ -1,0 +1,272 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COFFEE HOUSE — Кафе</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8f4ed;
+            color: #30251e;
+        }
+
+        /* Шапка */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background: #30251e;
+            color: white;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #d6a36a;
+        }
+
+        /* Головний екран */
+        .hero {
+            height: 85vh;
+            background:
+                linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+                url('https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1600');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 35px;
+            background: #b87946;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            transition: 0.3s;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .btn:hover {
+            background: #8c5935;
+            transform: scale(1.05);
+        }
+
+        /* Про нас */
+        section {
+            padding: 80px 8%;
+            text-align: center;
+        }
+
+        section h2 {
+            font-size: 35px;
+            margin-bottom: 25px;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.8;
+            font-size: 18px;
+        }
+
+        /* Меню */
+        .menu {
+            background: #eee5d8;
+        }
+
+        .menu-items {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .item {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            padding-bottom: 20px;
+            transition: 0.3s;
+        }
+
+        .item:hover {
+            transform: translateY(-8px);
+        }
+
+        .item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .item h3 {
+            margin: 18px 0 10px;
+        }
+
+        .price {
+            color: #a56838;
+            font-weight: bold;
+            font-size: 19px;
+        }
+
+        /* Контакти */
+        .contacts p {
+            margin: 15px;
+            font-size: 18px;
+        }
+
+        footer {
+            background: #30251e;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        /* Мобільна версія */
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 7px;
+                font-size: 14px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">☕ COFFEE HOUSE</div>
+
+        <nav>
+            <a href="#home">Головна</a>
+            <a href="#about">Про нас</a>
+            <a href="#menu">Меню</a>
+            <a href="#contacts">Контакти</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="hero" id="home">
+            <h1>Смак справжньої кави</h1>
+            <p>Затишок, аромат та незабутні моменти</p>
+            <a href="#menu" class="btn">Переглянути меню</a>
+        </div>
+
+        <section class="about" id="about">
+            <h2>Про наше кафе</h2>
+            <p>
+                Ласкаво просимо до COFFEE HOUSE!
+                Ми створили місце, де можна відпочити,
+                насолодитися ароматною кавою та смачними
+                десертами. Кожна чашка кави готується
+                з любов'ю для наших гостей.
+            </p>
+        </section>
+
+        <section class="menu" id="menu">
+            <h2>Наше меню</h2>
+            <p>Спробуйте наші найпопулярніші пропозиції</p>
+
+            <div class="menu-items">
+
+                <div class="item">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600">
+                    <h3>Капучино</h3>
+                    <p>Ніжна молочна пінка та ароматна кава</p>
+                    <br>
+                    <div class="price">85 грн</div>
+                </div>
+
+                <div class="item">
+                    <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=600">
+                    <h3>Лате</h3>
+                    <p>М'який смак та ніжна текстура</p>
+                    <br>
+                    <div class="price">95 грн</div>
+                </div>
+
+                <div class="item">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600">
+                    <h3>Шоколадний торт</h3>
+                    <p>Насичений шоколадний десерт</p>
+                    <br>
+                    <div class="price">120 грн</div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="contacts" id="contacts">
+            <h2>Завітайте до нас!</h2>
+            <p>📍 Адреса: м. Луцьк, вул. Центральна, 10</p>
+            <p>📞 Телефон: +380 99 123 45 67</p>
+            <p>🕒 Графік роботи: 09:00 – 22:00</p>
+
+            <br>
+            <a href="tel:+380991234567" class="btn">
+                Зателефонувати
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 COFFEE HOUSE. Усі права захищені.</p>
+        <p>Створено з ❤️ для любителів кави</p>
+    </footer>
+
+</body>
+</html>
